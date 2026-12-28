@@ -2,7 +2,7 @@
 
 **Windows x64 ｜ 遊戲引擎社群公開測試版**
 
-## [下載 Myriakin 0.1.71 安裝檔（Windows x64，66 MB）](https://github.com/Hao0321/Myriakin/releases/download/v0.1.71/MyriakinSetup-0.1.71.exe)
+## [下載 Myriakin 0.1.72 安裝檔（Windows x64，66 MB）](https://github.com/Hao0321/Myriakin/releases/download/v0.1.72/MyriakinSetup-0.1.72.exe)
 
 [版本紀錄與 SHA-256](https://github.com/Hao0321/Myriakin/releases/latest)　·　[回報問題](https://github.com/Hao0321/Myriakin/issues/new)
 
@@ -10,7 +10,7 @@
 
 ## 第一次使用
 
-1. 點上方下載連結，執行 `MyriakinSetup-0.1.71.exe`。
+1. 點上方下載連結，執行 `MyriakinSetup-0.1.72.exe`。
 2. 安裝後啟動 Myriakin，建立新專案，或開啟手上的 `.myriakin` 專案副本。
 3. 測試期間請保留原始專案備份。部分範本首次載入或切換畫面可能短暫停頓。
 
