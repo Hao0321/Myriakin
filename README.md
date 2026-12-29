@@ -2,7 +2,7 @@
 
 **Windows x64 ｜ 遊戲引擎社群公開測試版**
 
-## [下載 Myriakin 0.1.73 安裝檔（Windows x64，76 MB）](https://github.com/Hao0321/Myriakin/releases/download/v0.1.73/MyriakinSetup-0.1.73.exe)
+## [下載 Myriakin 0.1.87 安裝檔（Windows x64，76 MB）](https://github.com/Hao0321/Myriakin/releases/download/v0.1.87/MyriakinSetup-0.1.87.exe)
 
 [版本紀錄與 SHA-256](https://github.com/Hao0321/Myriakin/releases/latest)　·　[回報問題](https://github.com/Hao0321/Myriakin/issues/new)
 
@@ -10,11 +10,23 @@
 
 ## 第一次使用
 
-1. 點上方下載連結，執行 `MyriakinSetup-0.1.73.exe`。
+1. 點上方下載連結，執行 `MyriakinSetup-0.1.87.exe`。
 2. 安裝後啟動 Myriakin，建立新專案，或開啟手上的 `.myriakin` 專案副本。
 3. 測試期間請保留原始專案備份。部分範本首次載入或切換畫面可能短暫停頓。
 
 本版尚未加上 Windows 程式碼簽章。請核對發佈帳號與版本頁列出的 SHA-256。如有不符，請勿執行。
+
+## 用 F1 做第一個遊戲
+
+1. 在首頁按 **F1 → 做第一個遊戲 → 建立練習遊戲**，會另建「我的第一場冒險」。
+2. 點「跳高到 3 公尺」，再選「存檔並試玩」。用 WASD 移動，按住 **Shift** 跑步，放開恢復走路。移動時按 **Alt** 閃避，按空白鍵跳躍，按 F5 回到編輯器。
+3. 在專案裡按 **F1 → 連上 AI → 開啟連線設定**。選擇支援本機 MCP 的 AI 程式，依提示連線及重開程式。回到教學，複製查詢範例貼進 AI 對話，核對遊戲名稱後再試修改範例。AI 讀取的內容可能傳給服務商，建議先用練習遊戲。
+
+## 畫風與色調
+
+按 **F1 → 調整畫風 → 前往色調設定**，或用 **Ctrl+K** 搜尋 **PBR**、**NPR** 或「畫風」。如果右側顯示「套用」，先點一下，再調整手繪的明暗、顏色和亮度。
+
+這版使用手繪（NPR）顯示。測試中快速切換寫實（PBR）時，曾發生顯示卡驅動停止回應。即時切換暫停，既有專案的寫實比例會保留。
 
 ## 更新由你決定
 
